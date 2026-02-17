@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Davi ❤️ Vitória</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(270deg,#ff5f6d,#ffc371,#ff5f6d);
+    background-size:600% 600%;
+    animation:gradient 15s ease infinite;
+    color:white;
+    overflow-x:hidden;
+}
+
+@keyframes gradient{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+section{
+    min-height:100vh;
+    padding:100px 20px;
+    text-align:center;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.05);}
+    100%{transform:scale(1);}
+}
+
+.subtitle{
+    font-size:1.5rem;
+    margin-top:20px;
+}
+
+/* BOTÕES */
+button{
+    margin-top:30px;
+    padding:15px 35px;
+    font-size:18px;
+    border:none;
+    border-radius:50px;
+    background:#ff2e63;
+    color:white;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+button:hover{
+    transform:scale(1.1);
+    background:#ff004c;
+}
+
+/* CARTA */
+.carta{
+    max-width:700px;
+    margin:50px auto;
+    background:rgba(255,255,255,0.2);
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    display:none;
+    font-size:1.2rem;
+    line-height:1.6;
+}
+
+/* GALERIA */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin-top:50px;
+}
+
+.card{
+    position:relative;
+    overflow:hidden;
+    border-radius:20px;
+}
+
+.card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:0.5s;
+}
+
+.card:hover img{
+    transform:scale(1.1);
+}
+
+.card span{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    background:rgba(0,0,0,0.6);
+    padding:10px;
+}
+
+/* CONTADOR */
+.counter{
+    font-size:2rem;
+    margin-top:20px;
+}
+
+/* PEDIDO */
+.sim{
+    font-size:22px;
+    animation:glow 1.5s infinite alternate;
+}
+
+@keyframes glow{
+    from{box-shadow:0 0 10px #fff;}
+    to{box-shadow:0 0 30px #ff2e63;}
+}
+
+/* CORAÇÕES */
+.heart{
+    position:fixed;
+    top:-10px;
+    font-size:20px;
+    animation:fall linear forwards;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+}
+
+footer{
+    padding:30px;
+    text-align:center;
+    background:rgba(0,0,0,0.4);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MÚSICA -->
+<audio autoplay loop>
+<source src="https://cdn.pixabay.com/audio/2022/03/15/audio_115b9b80a8.mp3" type="audio/mp3">
+</audio>
+
+<section class="hero">
+    <h1>Davi ❤️ Vitória</h1>
+    <p class="subtitle">79 dias, 12 horas e 10 segundos vivendo o nosso amor.</p>
+    <button onclick="abrirCarta()">Abrir Carta 💌</button>
+
+    <div class="carta" id="carta">
+        Vitória,<br><br>
+        Desde que você entrou na minha vida, tudo ficou mais bonito.
+        Cada sorriso seu ilumina meu mundo.
+        Cada abraço seu é meu lugar favorito.
+        <br><br>
+        79 dias podem parecer pouco para alguns,
+        mas para mim foram os dias mais especiais da minha vida.
+        <br><br>
+        Eu te amo mais do que palavras conseguem explicar.
+        <br><br>
+        Com amor,<br>
+        Davi ❤️
+    </div>
+</section>
+
+<section>
+    <h2>Nossos Momentos ✨</h2>
+    <div class="gallery">
+        <div class="card">
+            <img src="https://i.postimg.cc/WhLpBkYN/IMG-20251007-WA0027.jpg">
+            <span>Nosso começo ❤️</span>
+        </div>
+        <div class="card">
+            <img src="https://i.postimg.cc/56d9hCK0/IMG-20251130-WA0016.jpg">
+            <span>Sorrisos juntos 😍</span>
+        </div>
+        <div class="card">
+            <img src="https://i.postimg.cc/jL0qp73L/IMG-20251130-WA0080.jpg">
+            <span>Momentos únicos 💕</span>
+        </div>
+        <div class="card">
+            <img src="https://i.postimg.cc/XpSNRC1B/IMG-20260110-WA0105.jpg">
+            <span>Nosso amor cresce 🌹</span>
+        </div>
+        <div class="card">
+            <img src="https://i.postimg.cc/YhK25WDv/IMG-20260207-WA0023.jpg">
+            <span>Para sempre nós 💍</span>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Estamos Juntos Há ⏳</h2>
+    <div class="counter">
+        79 dias, 12 horas e 10 segundos ❤️
+    </div>
+</section>
+
+<section>
+    <h2>Vitória, você aceita viver tudo comigo? 💍</h2>
+    <button class="sim" onclick="alert('Eu te amo infinitamente, Vitória! ❤️')">
+        SIM, PARA SEMPRE 💖
+    </button>
+</section>
+
+<footer>
+    Feito com todo amor por Davi para Vitória ❤️
+</footer>
+
+<script>
+
+/* Carta */
+function abrirCarta(){
+    document.getElementById("carta").style.display="block";
+}
+
+/* Corações */
+function criarCoracao(){
+    const heart=document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="❤️";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(Math.random()*3+2)+"s";
+    document.body.appendChild(heart);
+    setTimeout(()=>{heart.remove();},5000);
+}
+
+setInterval(criarCoracao,300);
+
+</script>
+
+</body>
+</html>
